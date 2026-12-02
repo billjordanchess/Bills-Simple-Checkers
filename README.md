@@ -9,7 +9,7 @@ A fast, dependency-free English Draughts (Checkers) engine and browser game writ
 - **Tournament Rules:** Enforces mandatory captures, multi-jump obstacle rules, promotion turn termination, threefold repetition draws, and the 40-move without a capture or man move draw rule.
 
 ## Running on Github
-Open Github Pages. 
+Open Github Pages. Click on the link below Github-pages. index.html will open and you play against the computer or watch the computer play itself.
 
 ## Running Locally
 Open `index.html` directly in any modern web browser—no build tools or dependencies required.
